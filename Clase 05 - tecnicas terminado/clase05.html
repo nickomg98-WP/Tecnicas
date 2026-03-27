@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h1>¡¡¡ Bienvenidos a tecnicas de programación con javascript !!!</h1>
+    <h2> Cursada lunes y miercoles de 15 a 18:30hs </h2>
+    <h2> Profesor: francisco acuña </h2>
+    <h2>email: francisacocuna.centro8@gmail.com</h2>
+    <h2>gitthub.com/Francisco-Acuna/2026_2C_TECNICAS_TURNO_TARDE</h2>
+
+    <script>
+
+        // ===================
+        //  JavaScript
+        // ===================
+
+        //comentario en linea
+        //uncomentario no forma parte del código, se utiliza para documentar, explicar algo
+        //hacer aclaraciones, generar recordatorios u observaciones.
+        /*
+                Bloque de comentarios son comentarios
+                en varias lieas
+        */
+
+
+
+        /* 
+                    ============================
+                    Introduccion a la consola
+                    ============================
+        
+                La consola es una herramienta que permite ver mensajes y resultados del código, en el 
+                navegador.
+                Para abrirla, generalmente se presiona F12 o hacer click derecho y seleccionar "inspeccionar".
+                Luego ie a la pestaña de "console.log()" lo cual es muy útil para depurar y entender el flujo del programa.
+        
+        
+        */
+
+        console.log("Hola mundo");
+
+        /*
+            =========================
+            Declaración de variables
+            ========================
+
+    una variable es un contenedor que almacena un valor
+    Las variables son escenciales en programación porque permiten almacenar la información
+    (como números, textos o estados) y manipularla a lo largo del programa. Esto hace posible,que el 
+    código responda a diferentes condiciones y realiza cálculos o cambios en función
+    de la informaciín que se le suministre.
+
+    En JS, los nombres de variables se conocen como indentificadores.
+    Y tienen las siguientes reglas de sintaxis para defiirlos correctamente:
+    -caracteres permitidos: pueden contener letras (A-Z, a-z), digitos (0-9), el caracter de guión bajo _ y el signo pesos $.
+    -Son case-sensitive, son sensibles a mayúsculas y minúscucla. Por ejemplo, variable, Variable y variable, son distintos.
+    - No se pueden utilizar las palabras reservadas del lenguaje (como if, while, return, let, ect).
+    -No pueden contener espacios. Para separar palabras se suele utilizar notaciones de camelCase.
+
+    Tipos de notaciones:
+    -camel case -> estoEsUnaFraseEnCamelCase
+    - pascal case -> EstoEsUnaFraseEnPascalCase
+                - snake case -> esto_es_una_frase_en_snake_case
+                    - kebaba case -> esto - es - una - frase - en - kebab -case
+
+    JavaScript permite declarar variables de tres maneras principales:
+
+        1. var
+        -es la forma antigua de declarar variables.
+            - tiene alcance global o de funcion, lo que puede llevar a compartimientos inesperados.
+            - se recomienda evitar su uso en nuevos proyectos.
+
+        2. let:
+        -es la forma moderna de declarar variables.
+                - tiene alcance de bloque(solo es accesible dentro del bloque donde se declara).
+                - permite reasignar nuevos valores
+
+        3. const
+        -se utiliza para declarar variables cuyo valor no debe cambiar.
+            - también tiene alcance de bloque.
+            - intentar reasignar un valor a una variable constant, generara un error.
+            
+        */
+
+        //ejemplo con var (no recomendado para nuevos proyectos)
+        var mensajeVar = "declarado con var"; //esto es una declaración de variable cono inicialización
+        console.log("var:", mensajeVar);
+
+
+        //ejemplo con let
+        let mensajeLet = "declarado con let";
+        console.log("let:", mensajeLet);
+
+        //ejemplo con const
+        const mensajeconst = "declarado con const";
+        console.log("const:", mensajeconst);
+        console.log("const", mensajeconst);
+        //lo anterior da error porque no puede cambiar los valores de una variable const.
+
+        /* 
+       ESTOS CODIGOS NO VAN A FUNCIONAR PORQUE EL CODIGO SE CORTA POR EL ERROR
+    
+        */
+
+
+
+
+        
+        let v1 = 10, v2 = 20, v3 = 30; //declaracion y asignacion multiple en linea
+
+        /*
+        ===========================
+        Tipos de datos primitivos
+        ===========================
+        
+        En Java Script  existen varios tipos de datos basicos o primitivos.
+        
+        -Números: pueden ser enteros o decimales
+        - Cadenas de texto (strings): representan texto y se definen entre comillas dobles "" o simple ''.
+        - Booleanos solo tienen dos valores posibles, true (verdadero) y false (falso)
+        - Null representa la usencia intencional de cualquier valor u objetos.
+        - undefined: indica que una variable a sido declarada pero no se le ha asignado ningun
+        valor.
+        
+        
+        al declarar una variable con let, const o var, no se indica el tipo de dato. 
+        simplemente se asigna un valor y el motor de JavaScript infiere el tipo de dato a partir del liteal utilizado.
+        
+        literal valor que se le asigna a una variable
+        
+        */
+
+
+        //y el motor de JavaScript infiere el tipo de dato a partir de literal usado
+
+        //números - number
+        let numeroEntero = 42;
+        let numeroDecimal = 3.78;
+        console.log("Numeroentero:", numeroEntero);
+        console.log("Numerodecimal:", numeroDecimal);
+
+        //cadenas - strings 
+        let saludo = "hola mundo";
+        let despedida = 'chau mundo!';
+        console.log("saludo", saludo);
+        console.log("Despedida", despedida);
+
+        //tecnicamente no hay diferencia en el resultado , ambas formas definene a las cadenas  y se comportan de 
+        //la misma manera. Lo importante es ser consistente con el resto del codigo.
+
+        //booleanos - boolean
+        let esVerdadero = true;
+        let esFalso = false;
+        console.log("Booleano verdadero", esVerdadero);
+        console.log("Booleano es falso", esFalso);
+
+        //nulos - null
+
+        let valorNulo = null; //representa "ningún valor" intencionalmente asignado
+        console.log("Valor null", valorNulo);
+
+        //sin definir - undefined
+        let sinValor; //Declarada pero sin asignación, por lo tanto es undefined.
+        console.log("Valor undefined", sinValor);
+
+        //JavaScript es un lenguaje de tipado débil.
+        //No es necesario declarar el tipo de dato y éste puede cambiar en tiempo de ejecución.
+
+        let edad = 20;
+        console.log(edad, typeof edad); //Numbre
+        //typeof es un operador que índica el tipo de dato de la variable
+        edad = "veinte"; //reasigno el valor, pero en este caso es una cadena
+        console.log(edad, typeof edad); //string
+
+
+        //==========================
+         //   Manejo de cadenas
+        //==========================
+        //conversión de minúsculas y mayúsculas
+       // metodos toLowerecas() y toUppeCase
+        console.log("minusculas", saludo.toLowerCase());//hola mundo
+        console.log("mayudculas", saludo.toUpperCase());//HOLA MUNDO
+
+    //comparación de cadenas
+
+    //las comparaciones son case sensitive (sensibles a mayusculas y minusculas)
+    let cadena1 = "JavaScript";
+    let cadena2 = "JavaScript";
+
+    console.log("comparación exacta (===)", cadena1 === cadena2); //false
+    //para comparar sin distinguir entre mayúsculas y minúsculas, se puede utilizar el toLowerCase()
+    console.log("comparación ignorando mayúsculas/minúsculas", cadena1.toLowerCase() === cadena2.toLowerCase());//true
+    //extracción de porción de texto
+    //metodos: substring(), slice() y substr().
+    let texto = "Aprendiendo JavaScript";
+
+    //substring(), obtiene una porción del texto tal cual esta definido.
+    //Parametros son los valores de entrada y van dentro de los parentesis
+    console.log("substring():", texto.substring());
+    //si pusiera un número negativo va a devolver el mismo texto, ya que el negativo lo toma como un 0
+    //y el 0 representa la primera posición de la cadena, por lo tanto comienza a devolver de ahí.
+    console.log("substring(-3):", texto.substring(-3));//aprendiendo JavaScript
+    //substring () con un parámetro entero, devuelve el texto a partir del índice del parámetro 
+    console.log("substring(12):",texto.substring(12));//JavaScript 
+
+    //substring() con dos parametros enteros, devuelve el texto a partir del índice del primer parametor
+    //hasta el índice deñ segundo parámetro (sin incluirlo).
+    console.log("substring(12,16):", texto.substring(12,16));//java
+    
+    //slice()
+    //es similar substring 
+    console.log("slice():", texto.slice(0,11));//aprendiendo
+    //si ponemos un valor negativo contara de atras hacia adelante
+    console.log("slice(-6)", texto.slice(-6));//script
+
+    //substr() es otro método para lo mismo pero se desaconseja su uso.
+
+    //método charAt() para extraer un caracter
+    console.log("charAt(16)",texto.charAt(16)); // s
+
+    //Búsqueda de contenido en una cadena
+    //metodos includes()
+    //verifica si la cadena contiene subcadena, devuelve un booleano.
+    console.log("contiene'java'?:", texto.includes("Java"));//true
+    console.log("contiene 'javar':", texto.includes("Javar"));//false
+
+    //también se puede utilizar indexof() para encontrar la posición
+    console.log("indice de 'JavaScript':", texto.indexOf("JavaScript"));//12
+    
+    //si no encuentra coincidencia, devuelve -1
+    console.log("índice de 'JavaScript':", texto.indexOf('Javascript'));//-1
+
+    //verificar cómo empieza o como termina una cadena
+    //métodos starWith y endWith ().
+    console.log("Empieza con 'aprendiendo'?:",  texto.startsWith("Aprendiendo"));//true
+    console.log("Termina con 'Script'?", texto.endsWith("Script"));//true
+
+    //longitud de una cadena.
+    //Propiedad length devuelve un número entero con la longitud, es decir, la cantidad de caracteres que tiene
+    console.log("cantidad de caracteres en texto:", texto.length);
+    
+
+    //quitar espacios
+    //metodo trim() elimin los espacios que haya detras y delante de una cadena.
+    let texto2 = "        Hola Mundo           "
+    console.log("Texto sin espacios con trim():", texto2.trim());
+
+//remplazar cadenas
+
+//metodo replace ()
+
+let frutas = "manzana, manzana, naranja";
+
+//remplaza la primera ocurrencia de la cadena
+console.log("Remplazo la primera ocurrencia con replace(): ", frutas.replace("manzana", "banana"));
+
+//replaceAll reemplaza toddas las veces que aparece la cadena
+console.log("remplaza todas las ocurrencias con replaceAll() ", frutas.replaceAll("manzana", "banana"));
+
+//el método replace() utilizado con expresiones regulares nos permite buscar y reemplazar patrones
+let texto3 = "mi número de teléfono es 011-8888-9999 y mi número laboral es 365-7777-8888.";
+console.log("Reemplazo de cadenas con expresiones regulares: ", texto3.replace(/\d{3}-\d{4}-\d{4}/g, "HIDDEN INFORMATION"));
+
+//La expresión regular /\d{3}-\d{4}-\d{4}/ busca patrones que coinciden con 3 digitos, un guion, 4 dígitos, 
+//otro guión y 4 dígitos más.
+
+//repetir cadena
+
+//método repeat() repite la cadena la cantidad de veces que le indiquemos por parámetro.
+let texto4 = "hola";
+console.log("Cadena repetida 3 veces: ", texto4.repeat(3));
+
+//concatenación de cadenas
+//la concatenación es la unión de cadenas de texto
+//uso del operador + para concatenar cadenas:
+let nombre = "juan";
+let apellido = "Perez";
+let nombreCompleto = nombre +" " + apellido;
+console.log("Nombre completo: " + nombreCompleto);
+
+//uso de templates literals (plantilla literales) para una concatenación más flexible:
+let edadPersona = 35;
+let mensajePersona = `Mi nombre es ${nombreCompleto} y tengo ${edadPersona} años.`;
+console.log("mensaje usado template literals: ", mensajePersona);
+//las comillas que utilizamos se conocen como backticks o comillas invertidas. Pueden estar al lado del botón.
+//de enter y se presiona junto a la tecla ALT GR y un espacio. O  ALT + 96 (código ASCII)
+
+//nota sobre la concatenación con el operador +
+//cuando el operador + se usa con una cadena y un número, el número se convierte en texto.
+console.log("concatenación: ", "el resultado es " +10 + 5);
+//si queremos que se mantengan los números para un cálculo, por ejemplo, debemos ponerlo entre paréntesis.
+console.log("Concatenación 2", "El resultado es " + (10 + 5));
+
+
+//========================================
+//              EJERCICIO
+//========================================
+
+
+/*
+================================================
+                    Consigna
+===============================================
+
+“A Cuesta le cuesta subir la cuesta y en medio de la cuesta, va y
+se acuesta..
+*/
+
+//CODIGO ORIGINAL
+let palabra1 = "Cuesta";
+let palabra2 = "subir";
+let palabra3 = "la";
+let palabra4 = "a";
+let palabra5 = "e";
+let palabra6 = "l";
+let palabra7 = "v";
+let palabra8 = "s";
+let palabra9 = "n";
+let palabra10 = "d";
+let palabra11 = "y";
+let palabra12 = "medio";
+
+
+//adiciones al condigo original
+let le = palabra6 + palabra5; // une los valores de `palabra6` y `palabra5` e imprime "le"
+let de = palabra10 + palabra5; //une los valores de `palabra10` y `palabra5` e imprime "de"
+let va = palabra7 + palabra4; //une los valores de `palabra7` y `palabra4` e imprime "va"
+let acuesta = palabra4 + palabra1; //une los valores `palabra4` y `palabra1` e imprime "aCuesta", es necesaro utilizar .toLowerCase()
+let en = palabra5 + palabra9;//une los valores de `palabra5` y `palabra9` e imprime "en"
+let se = palabra8 + palabra5;// une los valores de `palabra8` y `palabra5` e imprime "se"
+let punto = ".";//imprime ".." en la consola
+
+
+
+//Codigo que va a trasladarse a la consola
+
+console.log(`“${palabra4.toUpperCase()} ${palabra1} ${le} ${palabra1.toLowerCase()} ${palabra2} ${palabra3} ${palabra1.toLowerCase()} ${palabra11} ${en} ${palabra12} ${de} ${palabra3} ${palabra1.toLowerCase()}, ${va} ${palabra11} ${se} ${acuesta.toLowerCase()}${punto}”`);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+
+</body>
+
+</html>
